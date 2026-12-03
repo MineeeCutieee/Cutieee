@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#190b13">
+  <title>A Letter For Rosogolla ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="petals" aria-hidden="true"></div>
+
+  <main>
+    <section class="screen hero active" id="welcome">
+      <div class="eyebrow">A LITTLE NOTE FROM YOUR HONEY</div>
+      <div class="seal">♡</div>
+      <p class="small-heading">For someone very special</p>
+      <h1>Hey, <em>Rosogolla.</em></h1>
+      <p class="intro">I have something from my heart to tell you...</p>
+      <button class="primary-btn" id="openBtn">Open my heart <span>♡</span></button>
+      <p class="hint">Best experienced with the music on</p>
+    </section>
+
+    <section class="screen apology" id="apology">
+      <div class="eyebrow">A NOTE THAT MATTERS</div>
+      <p class="script">From my heart,</p>
+      <h2>I'm really<br><em>sorry.</em></h2>
+      <div class="divider"><span>✦</span></div>
+      <article class="letter">
+        <p>My dearest Rosogolla,</p>
+        <p>I may not always find the perfect words, but I never want you to feel that your feelings don't matter. If I hurt you, upset you, or made your day a little heavier, I'm genuinely sorry.</p>
+        <p>You deserve patience, care, respect, and someone who listens. I know that saying sorry is only the beginning — what matters is understanding, learning, and showing it through my actions.</p>
+        <p>I'm not asking you to forget how you feel or to be okay instantly. Take your time. I just wanted you to know that you are important to me, and I truly regret making you upset.</p>
+        <p class="closing">With all my love,<br><strong>Your Honey <span>♥</span></strong></p>
+      </article>
+      <button class="primary-btn" id="continueBtn">One little question <span>♡</span></button>
+    </section>
+
+    <section class="screen question" id="question">
+      <div class="eyebrow">JUST ONE LITTLE QUESTION</div>
+      <div class="big-heart">♥</div>
+      <h2>Can you forgive<br><em>your Honey?</em></h2>
+      <p class="intro">No pressure, Rosogolla. Your feelings matter, always.</p>
+      <div class="actions">
+        <button class="primary-btn" id="yesBtn">I'll forgive you ❤️</button>
+        <button class="soft-btn" id="laterBtn">I need a little time</button>
+      </div>
+      <p class="response" id="response"></p>
+    </section>
+
+    <section class="screen finale" id="finale">
+      <div class="eyebrow">A LITTLE PROMISE</div>
+      <div class="final-heart">♥</div>
+      <h2>Thank you,<br><em>Rosogolla.</em></h2>
+      <p class="final-message">I'll keep trying to understand you better, listen a little closer, and make sure my actions speak louder than my apologies.</p>
+      <p class="signature">Forever yours,<br><strong>Your Honey ❤️</strong></p>
+      <button class="soft-btn" id="replayBtn">Read it again ↺</button>
+    </section>
+  </main>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle music">♫ <span>Music off</span></button>
+  <audio id="bgMusic" src="music.wav" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
